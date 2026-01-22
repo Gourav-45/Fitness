@@ -32,5 +32,22 @@
             "carbs": 3.0,
             "fat": 3.0
         }
+    },
+    "2026-01-22": {
+        "foods": [
+            {
+                "food": "ee",
+                "calories": 22.0,
+                "protein": 22.0,
+                "carbs": 22.0,
+                "fat": 22.0
+            }
+        ],
+        "totals": {
+            "calories": 22.0,
+            "protein": 22.0,
+            "carbs": 22.0,
+            "fat": 22.0
+        }
     }
 }
