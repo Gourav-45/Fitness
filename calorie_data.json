@@ -19,18 +19,18 @@
     "2026-01-21": {
         "foods": [
             {
-                "food": "cheese",
-                "calories": 55.0,
-                "protein": 55.0,
-                "carbs": 55.0,
-                "fat": 55.0
+                "food": "gg",
+                "calories": 3.0,
+                "protein": 3.0,
+                "carbs": 3.0,
+                "fat": 3.0
             }
         ],
         "totals": {
-            "calories": 55.0,
-            "protein": 55.0,
-            "carbs": 55.0,
-            "fat": 55.0
+            "calories": 3.0,
+            "protein": 3.0,
+            "carbs": 3.0,
+            "fat": 3.0
         }
     }
 }
