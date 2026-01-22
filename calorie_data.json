@@ -36,18 +36,18 @@
     "2026-01-22": {
         "foods": [
             {
-                "food": "ee",
-                "calories": 22.0,
-                "protein": 22.0,
-                "carbs": 22.0,
-                "fat": 22.0
+                "food": "almond",
+                "calories": 99.0,
+                "protein": 99.0,
+                "carbs": 99.0,
+                "fat": 99.0
             }
         ],
         "totals": {
-            "calories": 22.0,
-            "protein": 22.0,
-            "carbs": 22.0,
-            "fat": 22.0
+            "calories": 99.0,
+            "protein": 99.0,
+            "carbs": 99.0,
+            "fat": 99.0
         }
     }
 }
